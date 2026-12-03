@@ -1,6 +1,6 @@
 # Mediroza General Hospital — Week 4 Penetration Testing
 
-**Networkwalks Cybersecurity Internship | Batch B083 | Week 4**  
+**Networkwalks Cybersecurity Internship | Batch B084 | Week 4**  
 **Assessment type:** Black-box penetration testing and vulnerability assessment  
 **Target:** `https://medirozahospital.com`  
 **Tester:** Ibrahim Abimbola Bello
@@ -181,8 +181,9 @@ Mediroza_Week4_GitHub/
 ## Author
 
 **Ibrahim Abimbola Bello**  
-Cybersecurity Internship — Networkwalks | Batch B083  
+Cybersecurity Internship — Networkwalks | Batch B084  
 LinkedIn: [Ibrahim Abimbola Bello](https://www.linkedin.com/in/bello-ibrahim-a42995441/)
+GitHub: https://github.com/ib0047267-alt
 
 ---
 
